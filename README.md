@@ -1,0 +1,2 @@
+# minmaxscore
+calculate average score
